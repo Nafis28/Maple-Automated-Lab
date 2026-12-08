@@ -1,0 +1,43 @@
+﻿PyTorch version: 2.11.0+cu128
+Is debug build: False
+CUDA used to build PyTorch: 12.8
+ROCM used to build PyTorch: N/A
+
+OS: Microsoft Windows 11 Pro (10.0.26300 64-bit)
+GCC version: Could not collect
+Clang version: Could not collect
+CMake version: Could not collect
+Libc version: N/A
+
+Python version: 3.11.15 (main, Jun 11 2026, 04:59:07) [MSC v.1944 64 bit (AMD64)] (64-bit runtime)
+Python platform: Windows-10-10.0.26300-SP0
+Is CUDA available: True
+CUDA runtime version: Could not collect
+CUDA_MODULE_LOADING set to:
+GPU models and configuration: GPU 0: NVIDIA GeForce RTX 3060
+Nvidia driver version: Could not collect
+cuDNN version: Could not collect
+Is XPU available: False
+HIP runtime version: N/A
+MIOpen runtime version: N/A
+Is XNNPACK available: True
+Caching allocator config: N/A
+
+CPU:
+Name: AMD Ryzen 5 7600 6-Core Processor
+Manufacturer: AuthenticAMD
+Family: 107
+Architecture: 9
+ProcessorType: 3
+DeviceID: CPU0
+CurrentClockSpeed: 3801
+MaxClockSpeed: 3801
+L2CacheSize: 6144
+L2CacheSpeed: None
+Revision: 24834
+
+Versions of relevant libraries:
+[pip3] numpy==2.4.6
+[pip3] torch==2.11.0+cu128
+[pip3] torchvision==0.26.0+cu128
+[conda] Could not collect

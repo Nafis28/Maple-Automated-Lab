@@ -14,9 +14,9 @@ from tempfile import TemporaryDirectory
 import cv2
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-VIDEO_PATH = PROJECT_ROOT / "datasets/raw/videos/skill.mp4"
-OUTPUT_DIR = PROJECT_ROOT / "datasets/processed/frames/skill"
-TARGET_FPS = 2.0
+VIDEO_PATH = PROJECT_ROOT / "datasets/raw/videos/combat.mp4"
+OUTPUT_DIR = PROJECT_ROOT / "datasets/processed/frames/combat"
+TARGET_FPS = 0.5
 LOGGER = logging.getLogger(__name__)
 
 
