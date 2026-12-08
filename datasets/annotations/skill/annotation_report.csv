@@ -1,0 +1,192 @@
+image,label_file,total_objects,player,monster,ladder,meso,item,annotation_status,needs_manual_review,uncertainty_flags
+frame_000000.png,frame_000000.txt,5,1,2,2,0,0,annotated,no,
+frame_000015.png,frame_000015.txt,5,1,2,2,0,0,annotated,no,
+frame_000030.png,frame_000030.txt,5,1,2,2,0,0,annotated,no,
+frame_000045.png,frame_000045.txt,5,1,2,2,0,0,annotated,no,
+frame_000060.png,frame_000060.txt,5,1,2,2,0,0,annotated,no,
+frame_000075.png,frame_000075.txt,5,1,2,2,0,0,annotated,no,
+frame_000090.png,frame_000090.txt,5,1,2,2,0,0,annotated,no,
+frame_000105.png,frame_000105.txt,4,1,1,2,0,0,annotated,no,
+frame_000120.png,frame_000120.txt,4,1,1,2,0,0,annotated,no,
+frame_000135.png,frame_000135.txt,6,1,3,2,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_000150.png,frame_000150.txt,6,1,3,2,0,0,annotated,no,
+frame_000165.png,frame_000165.txt,6,1,3,2,0,0,annotated,no,
+frame_000180.png,frame_000180.txt,6,1,3,2,0,0,annotated,no,
+frame_000195.png,frame_000195.txt,6,1,3,2,0,0,annotated,no,
+frame_000210.png,frame_000210.txt,5,1,2,2,0,0,annotated,no,
+frame_000225.png,frame_000225.txt,5,1,2,2,0,0,annotated,no,
+frame_000240.png,frame_000240.txt,6,1,3,2,0,0,annotated,no,
+frame_000255.png,frame_000255.txt,6,1,3,2,0,0,annotated,no,
+frame_000270.png,frame_000270.txt,5,1,2,2,0,0,annotated,no,
+frame_000285.png,frame_000285.txt,5,1,2,2,0,0,annotated,no,
+frame_000300.png,frame_000300.txt,5,1,2,2,0,0,annotated,no,
+frame_000315.png,frame_000315.txt,7,1,3,2,1,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_000330.png,frame_000330.txt,6,1,2,2,1,0,annotated,no,
+frame_000345.png,frame_000345.txt,4,1,1,2,0,0,annotated,no,
+frame_000360.png,frame_000360.txt,6,1,1,2,2,0,annotated,no,
+frame_000375.png,frame_000375.txt,4,1,0,2,1,0,annotated,no,
+frame_000390.png,frame_000390.txt,5,1,0,2,2,0,annotated,no,
+frame_000405.png,frame_000405.txt,6,1,1,2,2,0,annotated,no,
+frame_000420.png,frame_000420.txt,5,1,1,2,1,0,annotated,no,
+frame_000435.png,frame_000435.txt,5,1,1,2,1,0,annotated,no,
+frame_000450.png,frame_000450.txt,4,1,1,2,0,0,annotated,no,
+frame_000465.png,frame_000465.txt,4,1,1,2,0,0,annotated,no,
+frame_000480.png,frame_000480.txt,4,1,0,3,0,0,annotated,no,
+frame_000495.png,frame_000495.txt,12,1,6,5,0,0,annotated,no,
+frame_000510.png,frame_000510.txt,13,1,7,5,0,0,annotated,no,
+frame_000525.png,frame_000525.txt,12,1,5,6,0,0,annotated,no,
+frame_000540.png,frame_000540.txt,12,1,6,5,0,0,annotated,no,
+frame_000555.png,frame_000555.txt,12,1,6,5,0,0,annotated,no,
+frame_000570.png,frame_000570.txt,12,1,6,5,0,0,annotated,no,
+frame_000585.png,frame_000585.txt,13,1,6,6,0,0,annotated,no,
+frame_000600.png,frame_000600.txt,12,1,5,6,0,0,annotated,no,
+frame_000615.png,frame_000615.txt,12,1,5,6,0,0,annotated,no,
+frame_000630.png,frame_000630.txt,14,1,7,6,0,0,annotated,no,
+frame_000645.png,frame_000645.txt,14,1,7,6,0,0,annotated,no,
+frame_000660.png,frame_000660.txt,14,1,7,6,0,0,annotated,no,
+frame_000675.png,frame_000675.txt,14,1,7,6,0,0,annotated,no,
+frame_000690.png,frame_000690.txt,14,1,7,6,0,0,annotated,no,
+frame_000705.png,frame_000705.txt,14,1,7,6,0,0,annotated,no,
+frame_000720.png,frame_000720.txt,14,1,7,6,0,0,annotated,no,
+frame_000735.png,frame_000735.txt,14,1,6,6,0,1,annotated_flagged,yes,"item_drop: snail shell drop labelled as item, confirm class"
+frame_000750.png,frame_000750.txt,13,1,5,6,0,1,annotated_flagged,yes,"item_drop: snail shell drop labelled as item, confirm class"
+frame_000765.png,frame_000765.txt,13,1,6,6,0,0,annotated,no,
+frame_000780.png,frame_000780.txt,13,1,6,6,0,0,annotated,no,
+frame_000795.png,frame_000795.txt,13,1,6,6,0,0,annotated,no,
+frame_000810.png,frame_000810.txt,13,1,6,6,0,0,annotated,no,
+frame_000825.png,frame_000825.txt,13,1,5,6,0,1,annotated_flagged,yes,"item_drop: snail shell drop labelled as item, confirm class"
+frame_000840.png,frame_000840.txt,13,1,5,6,0,1,annotated_flagged,yes,"item_drop: snail shell drop labelled as item, confirm class"
+frame_000855.png,frame_000855.txt,13,1,4,6,1,1,annotated_flagged,yes,"item_drop: snail shell drop labelled as item, confirm class"
+frame_000870.png,frame_000870.txt,13,1,3,6,1,2,annotated_flagged,yes,"item_drop: snail shell drop labelled as item, confirm class"
+frame_000885.png,frame_000885.txt,11,1,3,5,1,1,annotated_flagged,yes,"item_drop: snail shell drop labelled as item, confirm class"
+frame_000900.png,frame_000900.txt,9,1,3,5,0,0,annotated,no,
+frame_000915.png,frame_000915.txt,10,1,4,5,0,0,annotated,no,
+frame_000930.png,frame_000930.txt,10,1,3,6,0,0,annotated,no,
+frame_000945.png,frame_000945.txt,11,1,4,6,0,0,annotated,no,
+frame_000960.png,frame_000960.txt,12,1,5,6,0,0,annotated,no,
+frame_000975.png,frame_000975.txt,12,1,5,6,0,0,annotated,no,
+frame_000990.png,frame_000990.txt,15,1,8,6,0,0,annotated,no,
+frame_001005.png,frame_001005.txt,15,1,8,6,0,0,annotated,no,
+frame_001020.png,frame_001020.txt,13,1,6,6,0,0,annotated,no,
+frame_001035.png,frame_001035.txt,9,1,5,3,0,0,annotated,no,
+frame_001050.png,frame_001050.txt,7,1,4,2,0,0,annotated,no,
+frame_001065.png,frame_001065.txt,7,1,4,2,0,0,annotated,no,
+frame_001080.png,frame_001080.txt,5,1,3,1,0,0,annotated,no,
+frame_001095.png,frame_001095.txt,5,1,3,1,0,0,annotated,no,
+frame_001110.png,frame_001110.txt,5,1,3,1,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001125.png,frame_001125.txt,5,1,3,1,0,0,annotated,no,
+frame_001140.png,frame_001140.txt,6,1,4,1,0,0,annotated_flagged,yes,"fast_camera_move: camera jump, check ladder/rope alignment"
+frame_001155.png,frame_001155.txt,5,0,4,1,0,0,annotated_flagged,yes,"no_player_detected: player not visible or not identifiable, check manually; fast_camera_move: camera jump, check ladder/rope alignment"
+frame_001170.png,frame_001170.txt,11,0,5,6,0,0,annotated_flagged,yes,"no_player_detected: player not visible or not identifiable, check manually; fast_camera_move: camera jump, check ladder/rope alignment"
+frame_001185.png,frame_001185.txt,15,1,8,6,0,0,annotated_flagged,yes,"fast_camera_move: camera jump, check ladder/rope alignment"
+frame_001200.png,frame_001200.txt,16,1,9,6,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001215.png,frame_001215.txt,14,1,7,6,0,0,annotated,no,
+frame_001230.png,frame_001230.txt,13,1,6,6,0,0,annotated,no,
+frame_001245.png,frame_001245.txt,12,1,5,6,0,0,annotated,no,
+frame_001260.png,frame_001260.txt,17,1,9,6,1,0,annotated,no,
+frame_001275.png,frame_001275.txt,13,1,6,6,0,0,annotated,no,
+frame_001290.png,frame_001290.txt,16,1,8,6,1,0,annotated,no,
+frame_001305.png,frame_001305.txt,14,1,7,5,1,0,annotated,no,
+frame_001320.png,frame_001320.txt,13,1,7,5,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001335.png,frame_001335.txt,12,1,6,5,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001350.png,frame_001350.txt,7,1,5,1,0,0,annotated,no,
+frame_001365.png,frame_001365.txt,7,1,4,2,0,0,annotated,no,
+frame_001380.png,frame_001380.txt,8,1,5,2,0,0,annotated,no,
+frame_001395.png,frame_001395.txt,7,1,4,2,0,0,annotated,no,
+frame_001410.png,frame_001410.txt,6,1,3,2,0,0,annotated,no,
+frame_001425.png,frame_001425.txt,6,1,3,2,0,0,annotated,no,
+frame_001440.png,frame_001440.txt,5,1,2,2,0,0,annotated,no,
+frame_001455.png,frame_001455.txt,4,1,1,2,0,0,annotated,no,
+frame_001470.png,frame_001470.txt,5,1,1,3,0,0,annotated,no,
+frame_001485.png,frame_001485.txt,6,1,1,4,0,0,annotated,no,
+frame_001500.png,frame_001500.txt,6,1,1,4,0,0,annotated,no,
+frame_001515.png,frame_001515.txt,6,1,1,4,0,0,annotated,no,
+frame_001530.png,frame_001530.txt,6,1,1,4,0,0,annotated,no,
+frame_001545.png,frame_001545.txt,6,1,1,4,0,0,annotated,no,
+frame_001560.png,frame_001560.txt,6,1,1,4,0,0,annotated,no,
+frame_001575.png,frame_001575.txt,6,1,1,4,0,0,annotated,no,
+frame_001590.png,frame_001590.txt,6,1,1,4,0,0,annotated,no,
+frame_001605.png,frame_001605.txt,5,1,0,4,0,0,annotated,no,
+frame_001620.png,frame_001620.txt,5,1,0,4,0,0,annotated,no,
+frame_001635.png,frame_001635.txt,5,1,0,4,0,0,annotated,no,
+frame_001650.png,frame_001650.txt,5,1,0,4,0,0,annotated,no,
+frame_001665.png,frame_001665.txt,5,1,0,4,0,0,annotated,no,
+frame_001680.png,frame_001680.txt,3,1,0,2,0,0,annotated,no,
+frame_001695.png,frame_001695.txt,4,1,1,2,0,0,annotated,no,
+frame_001710.png,frame_001710.txt,4,1,1,2,0,0,annotated,no,
+frame_001725.png,frame_001725.txt,6,1,3,2,0,0,annotated,no,
+frame_001740.png,frame_001740.txt,6,1,3,2,0,0,annotated,no,
+frame_001755.png,frame_001755.txt,6,1,3,2,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001770.png,frame_001770.txt,6,1,4,1,0,0,annotated,no,
+frame_001785.png,frame_001785.txt,6,1,4,1,0,0,annotated,no,
+frame_001800.png,frame_001800.txt,7,1,5,1,0,0,annotated,no,
+frame_001815.png,frame_001815.txt,7,1,5,1,0,0,annotated,no,
+frame_001830.png,frame_001830.txt,6,1,4,1,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001845.png,frame_001845.txt,7,1,5,1,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001860.png,frame_001860.txt,8,1,6,1,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001875.png,frame_001875.txt,7,1,4,1,1,0,annotated,no,
+frame_001890.png,frame_001890.txt,7,1,5,1,0,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_001905.png,frame_001905.txt,9,1,5,2,1,0,annotated,no,
+frame_001920.png,frame_001920.txt,11,1,6,3,1,0,annotated_flagged,yes,"edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_001935.png,frame_001935.txt,10,1,5,3,1,0,annotated,no,
+frame_001950.png,frame_001950.txt,11,1,6,3,1,0,annotated,no,
+frame_001965.png,frame_001965.txt,10,1,5,3,1,0,annotated,no,
+frame_001980.png,frame_001980.txt,11,1,6,3,1,0,annotated,no,
+frame_001995.png,frame_001995.txt,11,1,6,3,1,0,annotated_flagged,yes,"edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_002010.png,frame_002010.txt,10,1,5,3,1,0,annotated,no,
+frame_002025.png,frame_002025.txt,10,1,5,3,1,0,annotated_flagged,yes,"edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_002040.png,frame_002040.txt,11,1,6,3,1,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_002055.png,frame_002055.txt,11,1,6,3,1,0,annotated,no,
+frame_002070.png,frame_002070.txt,11,1,5,3,2,0,annotated,no,
+frame_002085.png,frame_002085.txt,11,1,5,3,2,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split; edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_002100.png,frame_002100.txt,11,1,5,3,2,0,annotated,no,
+frame_002115.png,frame_002115.txt,11,1,5,3,2,0,annotated,no,
+frame_002130.png,frame_002130.txt,11,1,5,3,2,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split; edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_002145.png,frame_002145.txt,9,1,3,3,2,0,annotated,no,
+frame_002160.png,frame_002160.txt,10,1,5,3,1,0,annotated,no,
+frame_002175.png,frame_002175.txt,10,1,4,3,2,0,annotated,no,
+frame_002190.png,frame_002190.txt,10,1,4,3,2,0,annotated_flagged,yes,"edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_002205.png,frame_002205.txt,10,1,4,3,2,0,annotated,no,
+frame_002220.png,frame_002220.txt,10,1,4,3,2,0,annotated,no,
+frame_002235.png,frame_002235.txt,10,1,4,3,2,0,annotated_flagged,yes,"edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_002250.png,frame_002250.txt,9,1,3,3,2,0,annotated,no,
+frame_002265.png,frame_002265.txt,10,1,4,3,2,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split; edge_on_meso: spinning coin seen edge-on, narrow box"
+frame_002280.png,frame_002280.txt,8,1,2,3,2,0,annotated,no,
+frame_002295.png,frame_002295.txt,8,1,3,3,1,0,annotated_flagged,yes,"overlapping_snails: touching snails were split automatically, check box split"
+frame_002310.png,frame_002310.txt,8,1,3,3,1,0,annotated,no,
+frame_002325.png,frame_002325.txt,7,1,2,3,1,0,annotated,no,
+frame_002340.png,frame_002340.txt,6,1,2,3,0,0,annotated,no,
+frame_002355.png,frame_002355.txt,6,1,2,3,0,0,annotated,no,
+frame_002370.png,frame_002370.txt,6,1,2,3,0,0,annotated,no,
+frame_002385.png,frame_002385.txt,7,1,3,3,0,0,annotated,no,
+frame_002400.png,frame_002400.txt,7,1,3,3,0,0,annotated,no,
+frame_002415.png,frame_002415.txt,6,1,2,3,0,0,annotated,no,
+frame_002430.png,frame_002430.txt,7,1,3,3,0,0,annotated,no,
+frame_002445.png,frame_002445.txt,7,1,3,3,0,0,annotated,no,
+frame_002460.png,frame_002460.txt,7,1,3,3,0,0,annotated,no,
+frame_002475.png,frame_002475.txt,7,1,2,3,1,0,annotated,no,
+frame_002490.png,frame_002490.txt,6,1,2,2,1,0,annotated,no,
+frame_002505.png,frame_002505.txt,6,1,2,2,1,0,annotated,no,
+frame_002520.png,frame_002520.txt,7,1,3,2,1,0,annotated,no,
+frame_002535.png,frame_002535.txt,6,1,3,2,0,0,annotated,no,
+frame_002550.png,frame_002550.txt,6,1,3,2,0,0,annotated,no,
+frame_002565.png,frame_002565.txt,6,1,3,2,0,0,annotated,no,
+frame_002580.png,frame_002580.txt,6,1,3,2,0,0,annotated,no,
+frame_002595.png,frame_002595.txt,6,1,3,2,0,0,annotated,no,
+frame_002610.png,frame_002610.txt,6,1,3,2,0,0,annotated,no,
+frame_002625.png,frame_002625.txt,6,1,3,2,0,0,annotated,no,
+frame_002640.png,frame_002640.txt,6,1,3,2,0,0,annotated,no,
+frame_002655.png,frame_002655.txt,7,1,3,2,1,0,annotated,no,
+frame_002670.png,frame_002670.txt,6,1,2,2,1,0,annotated,no,
+frame_002685.png,frame_002685.txt,6,1,2,2,1,0,annotated,no,
+frame_002700.png,frame_002700.txt,6,1,2,2,1,0,annotated,no,
+frame_002715.png,frame_002715.txt,5,1,2,2,0,0,annotated,no,
+frame_002730.png,frame_002730.txt,5,1,2,2,0,0,annotated,no,
+frame_002745.png,frame_002745.txt,5,1,2,2,0,0,annotated,no,
+frame_002760.png,frame_002760.txt,5,1,2,2,0,0,annotated,no,
+frame_002775.png,frame_002775.txt,4,1,1,2,0,0,annotated_flagged,yes,"player_under_effect: level-up or skill effect covers player, box edges approximate"
+frame_002790.png,frame_002790.txt,4,1,1,2,0,0,annotated_flagged,yes,"player_under_effect: level-up or skill effect covers player, box edges approximate"
+frame_002805.png,frame_002805.txt,4,1,1,2,0,0,annotated_flagged,yes,"player_under_effect: level-up or skill effect covers player, box edges approximate"
+frame_002820.png,frame_002820.txt,4,1,1,2,0,0,annotated_flagged,yes,"player_under_effect: level-up or skill effect covers player, box edges approximate"
+frame_002835.png,frame_002835.txt,4,1,1,2,0,0,annotated,no,
+frame_002850.png,frame_002850.txt,4,1,1,2,0,0,annotated,no,

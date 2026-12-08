@@ -2,6 +2,11 @@
 
 **Computer vision, dataset engineering and machine learning for 2D game environments**
 
+
+**Disclaimer: This project is developed solely for educational, research, and learning purposes and is not intended for commercial use.**
+
+
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.11-orange) ![CUDA](https://img.shields.io/badge/CUDA-12.8-green) ![Status](https://img.shields.io/badge/Status-Dataset%20prepared-blue)
 
 Maple-Automated-Lab is an applied AI research and engineering project that converts recorded MapleStory GMS gameplay into structured visual datasets. The project investigates object detection, spatial perception, temporal action recognition and predictive modelling using GPU-accelerated machine learning.

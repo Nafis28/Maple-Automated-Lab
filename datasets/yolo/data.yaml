@@ -1,0 +1,13 @@
+path: C:/Users/Administrator/Desktop/Maple-Automated-Lab/datasets/yolo
+
+train: images/train
+val: images/val
+
+nc: 5
+
+names:
+  0: player
+  1: monster
+  2: ladder
+  3: meso
+  4: item
