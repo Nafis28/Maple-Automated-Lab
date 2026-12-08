@@ -1,0 +1,5 @@
+player
+monster
+ladder
+meso
+item
